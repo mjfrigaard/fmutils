@@ -16,14 +16,18 @@ Imports:
     showtext,
     sysfonts
 Suggests:
+    covr,
+    glockr,
     knitr,
+    quarto,
     rmarkdown,
     stackcallr,
     testthat (>= 3.0.0),
     withr
-VignetteBuilder: knitr
-Remotes:
-    mjfrigaard/stackcallr
+VignetteBuilder: knitr, quarto
+Remotes: 
+    mjfrigaard/stackcallr,
+    mjfrigaard/glockr
 Config/testthat/edition: 3
 URL: https://mjfrigaard.github.io/fmutils/, https://github.com/mjfrigaard/fmutils
 BugReports: https://github.com/mjfrigaard/fmutils/issues
