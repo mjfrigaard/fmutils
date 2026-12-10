@@ -24,7 +24,7 @@ Suggests:
     stackcallr,
     testthat (>= 3.0.0),
     withr
-VignetteBuilder: knitr, quarto
+VignetteBuilder: quarto
 Remotes: 
     mjfrigaard/stackcallr,
     mjfrigaard/glockr

@@ -6,6 +6,7 @@ test_that("load_fm_fonts registers the Ubuntu families", {
 
 test_that("load_fm_fonts sets the showtext dpi outside knitr", {
   withr::defer(showtext::showtext_auto(FALSE))
+  withr::local_options(knitr.in.progress = NULL)
   load_fm_fonts(dpi = 320)
   expect_equal(showtext::showtext_opts()$dpi, 320)
 })
